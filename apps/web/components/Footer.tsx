@@ -58,7 +58,7 @@ export default function Footer() {
                 </div>
             </div>
             <span className="text-sm text-center mt-12">
-                <Link href="https://x.com/timooweiss" target="_blank">
+                <Link href="https://x.com/timoweiss" target="_blank">
                     Built by Timo Weiss
                 </Link>
             </span>

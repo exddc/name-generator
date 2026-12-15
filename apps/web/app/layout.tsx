@@ -48,7 +48,7 @@ export const metadata: Metadata = {
             'Generate domain names for you business, app, or project that are guaranteed available to register',
         images: ['https://name-generator.timoweiss.me/og-image.jpg'],
         card: 'summary_large_image',
-        creator: '@timooweiss',
+        creator: '@timoweiss',
     },
 };
 
